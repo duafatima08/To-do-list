@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <div
+        class="min-h-screen bg-gradient-to-r from-cyan-100 via-purple-100 to-pink-100 flex items-center justify-center p-5">
+
+        <div class="bg-white w-full max-w-md md:max-w-lg p-6 rounded-2xl shadow-xl">
+
+            <!-- Heading -->
+            <h1 class="text-3xl md:text-4xl font-bold text-center text-cyan-700 mb-6">
+                <i class="fa-solid fa-clipboard-list"></i>
+                To-Do List
+            </h1>
+
+            <!-- Input -->
+            <div class="flex flex-col sm:flex-row gap-3 mb-6">
+
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Enter your task..."
+                    class="border border-gray-300 rounded-lg p-3 w-full outline-none focus:border-cyan-500">
+
+                <button
+                    onclick="addingTask()"
+                    class="bg-cyan-600 text-white px-6 py-3 rounded-lg hover:bg-cyan-700">
+                    Add
+                </button>
+            </div>
+            <!-- Tasks -->
+            <div id="list-container" class="space-y-3">
+       </div>
+</div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
